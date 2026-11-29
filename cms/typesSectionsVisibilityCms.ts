@@ -16,6 +16,7 @@ export interface SectionsVisibilityCmsType {
   subscriptionEnabledMapaTempoReal: boolean;
   subscriptionEnabledRoteiro: boolean;
   subscriptionEnabledCircuitoTuristico: boolean;
+  subscriptionEnabledInstagram: boolean;
   tenantVisibleAtracaoLocal: boolean;
   tenantVisibleGastronomia: boolean;
   tenantVisibleMuseu: boolean;
@@ -31,6 +32,7 @@ export interface SectionsVisibilityCmsType {
   tenantVisibleMapaTempoReal: boolean;
   tenantVisibleRoteiro: boolean;
   tenantVisibleCircuitoTuristico: boolean;
+  tenantVisibleInstagram: boolean;
   roteiroIaIncludeGastronomia: boolean;
   cmsMenuVisibleAtracaoLocal: boolean;
   cmsMenuVisibleEvento: boolean;

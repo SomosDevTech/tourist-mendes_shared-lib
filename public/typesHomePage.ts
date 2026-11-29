@@ -97,5 +97,7 @@ export interface HomeSectionsVisibilityData {
   mapaTempoReal: HomeSectionVisibilityItem;
   roteiro: HomeSectionVisibilityItem;
   circuitoTuristico: HomeSectionVisibilityItem;
+  /** Feed colaborativo Instagram — visible só com toggle CMS + @ válido. */
+  instagram: HomeSectionVisibilityItem;
 }
 
