@@ -2,6 +2,8 @@ import { ImageData } from "./generalTypes";
 
 export interface HomeBanner {
   imageData: ImageData;
+  /** Título do banner (opcional no CMS desde 02/11; vazio = sem título). Usado na legenda do hero dos layouts. */
+  name?: string;
   description?: string;
   linkUrl: string;
 }
